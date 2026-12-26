@@ -1,8 +1,40 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
-<head><meta charset="UTF-8"><title>隐私政策 - haoyouli-auto-draft</title></head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隐私政策 - haoyouli-auto-draft</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; max-width: 780px; margin: 48px auto; padding: 0 24px; line-height: 1.75; color: #1f2937; }
+    h1 { font-size: 1.85rem; color: #111827; }
+    h2 { font-size: 1.15rem; margin-top: 24px; color: #111827; }
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta { color: #6b7280; font-size: 0.92rem; margin-top: 32px; border-top: 1px solid #e5e7eb; padding-top: 16px; }
+  </style>
+</head>
 <body>
   <h1>隐私政策 (Privacy Policy)</h1>
-  <p>本应用（haoyouli-auto-draft）仅在创作者本人授权下调用 TikTok 官方 Content Posting API 上传视频草稿，不收集、不存储、不向任何第三方共享他人隐私数据。</p>
+  <p>更新日期 / Last Updated: 2026-12-26</p>
+
+  <h2>1. 信息访问与授权用途 / Data Accessed</h2>
+  <p>haoyouli-auto-draft 仅在创作者本人通过 TikTok 官方 OAuth 2.0 授权后，调用 TikTok 官方 API（Login Kit 与 Content Posting API）执行以下操作：</p>
+  <ul>
+    <li><code>user.info.basic</code>：读取创作者的基础账号信息（如昵称、头像、公开标识符），用于确认当前绑定的账号。</li>
+    <li><code>video.upload</code>：将创作者选择的本地视频上传至其 TikTok 收件箱草稿箱。</li>
+    <li><code>video.publish</code>：在创作者明确确认标题与隐私权限后，将视频直接发布至其 TikTok 账号。</li>
+  </ul>
+
+  <h2>2. 凭证与数据保护 / Storage &amp; Protection</h2>
+  <p>授权凭证（如 <code>access_token</code> 与 <code>refresh_token</code>）仅保存在创作者本地授权环境中，且仅在用户授权范围内用于续期与完成视频上传/发布操作。</p>
+  <p>本工具不收集、不出售、不出租、也不向任何无关第三方共享用户隐私数据或授权凭证。</p>
+
+  <h2>3. 撤销授权与数据删除 / Revocation &amp; Deletion</h2>
+  <p>创作者可随时在 TikTok App 的「设置与隐私 → 安全 → 管理应用权限」中撤销对 haoyouli-auto-draft 的授权，并删除本地保存的授权凭证文件。</p>
+
+  <h2>4. 联系方式 / Contact</h2>
+  <p>如有隐私相关疑问或删除请求，请联系：<a href="mailto:haoyanbin36@gmail.com">haoyanbin36@gmail.com</a></p>
+
+  <div class="meta"><a href="./index.html">← 返回首页 (Home)</a> &nbsp;|&nbsp; <a href="./terms.html">服务条款 (Terms of Service)</a></div>
 </body>
 </html>
